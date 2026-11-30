@@ -1,6 +1,21 @@
 ---
 ---
 
+@article{
+vo2026aligned,
+abbr={Preprint},
+preview={fanchor_architecture.png},
+title={Aligned, yet distinct: Shared--Private Factorization of Multimodal Representations with Formal Guarantees},
+author={Huyen Vo and Mar{\'\i}a Mart{\'\i}nez-Garc{\'\i}a and Jonas Fischer and Isabel Valera},
+journal={arXiv preprint arXiv:2611.36054},
+year={2026},
+selected={true},
+abstract={Factorizing multimodal representations into shared and private (i.e., modality-specific) information requires capturing all and only cross-modal invariant information in the shared component, while preserving the remainder in private components. We introduce FAnchor, an end-to-end framework that achieves this factorization using lightweight adapters on pretrained embeddings and two complementary objectives. First, AnchorNCE aligns shared representations to a common anchor defined by their arithmetic mean, scaling linearly with the number of modalities. Importantly, it formally guarantees block-identifiability of the shared information, and allows for a fine-grained control of private-to-shared leakage with a single hyperparameter. Second, the private representations are optimized using a Matryoshka-like reconstruction loss with two terms: one that prioritizes reconstruction from the shared anchor alone, and another that refines the reconstruction by capturing modality-specific information in the private representations. Across controlled and real-world benchmarks, FAnchor achieves competitive or superior information preservation–leakage trade-offs over state-of-the-art methods, while improving robustness by nearly halving the retrieval rate of adversarial samples on RoCOCO.},
+arxiv={2611.36054},
+pdf={https://arxiv.org/abs/2611.36054},
+code={https://github.com/vothuckhanhhuyen/fanchor},
+}
+
 @inproceedings{
 vo2026holder,
 abbr={ICML},
