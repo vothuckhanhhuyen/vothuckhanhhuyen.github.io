@@ -444,6 +444,10 @@ nav[data-toggle="toc"] {
   z-index: 999;
 }
 
+.medium-zoom-image--opened {
+  will-change: auto !important;
+}
+
 #toc-sidebar {
   z-index: 1;
 }

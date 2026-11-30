@@ -5,3 +5,6 @@
 "NeurIPS":
   url: https://neurips.cc
   color: "#2e86c1"
+
+"Preprint":
+  color: "#a78bfa"
