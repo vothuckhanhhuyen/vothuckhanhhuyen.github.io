@@ -11,4 +11,6 @@ nav_order: 2
 
 {% bibliography %}
 
+<p style="font-size: 0.9em;">* denotes equal contribution</p>
+
 </div>
