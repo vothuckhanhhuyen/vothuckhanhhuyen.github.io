@@ -39,7 +39,7 @@ Hi, I'm Huyen. You can also call me Emily. 🍀
 
 I'm a PhD student at Saarland University and Max Planck Institute for Software Systems, in the [CS@Max Planck PhD program](https://www.cis.mpg.de/csmaxplanck-overview/), where I'm fortunate to be advised by [Prof. Isabel Valera](https://machinelearning.uni-saarland.de/isabel-valera/) in the [Probabilistic Machine Learning group](https://machinelearning.uni-saarland.de).
 
-<div style="border-left: 4px solid #27ae60; background: rgba(39,174,96,0.06); border-radius: 4px; padding: 0.8em 1em; margin: 1em 0;">
+<div style="display: flow-root; border-left: 4px solid #27ae60; background: rgba(39,174,96,0.06); border-radius: 4px; padding: 0.8em 1em; margin: 1em 0;">
 👩‍💻 My research follows two lines: <strong>multimodal representation learning</strong> and <strong>multimodal generative models</strong>. Both are driven by the same goal: learning informative representations that capture <em>shared semantic structure</em> across modalities while preserving <em>modality-specific information</em>. I study these problems from <strong>probabilistic perspectives</strong>, focusing on inference and optimization challenges in scalable multimodal systems with an arbitrary number of modalities.
 </div>
 
